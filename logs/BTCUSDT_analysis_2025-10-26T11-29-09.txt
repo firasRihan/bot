@@ -1,0 +1,92 @@
+════════════════════════════════════════════════════════════════════════════════
+  CRYPTO ANALYSIS REPORT - BTCUSDT
+  Generated: 10/26/2025, 1:29:09 PM
+════════════════════════════════════════════════════════════════════════════════
+
+📊 MARKET INFORMATION
+────────────────────────────────────────────────────────────────────────────────
+Symbol:           BTCUSDT
+Current Price:    $112702.66
+Timeframe:        4h
+Position Status:  NOT HOLDING
+
+📈 TECHNICAL INDICATORS
+────────────────────────────────────────────────────────────────────────────────
+RSI (14):         65.25
+MACD:             681.3709
+MACD Signal:      559.7073
+MACD Histogram:   121.6636
+MA (50):          $109613.97
+MA (200):         $113917.17
+EMA (20):         $110953.57
+EMA (50):         $110507.52
+ATR:              844.41
+Volume (24h):     2.13K
+Volume MA (20):   2.02K
+
+📊 BOLLINGER BANDS
+────────────────────────────────────────────────────────────────────────────────
+Upper Band:       $112586.19
+Middle Band:      $110868.24
+Lower Band:       $109150.30
+
+🎯 SUPPORT & RESISTANCE LEVELS
+────────────────────────────────────────────────────────────────────────────────
+Resistance Levels:
+  R1: $112950.00 (+0.22%)
+
+Support Levels:
+  S1: $107934.27 (-4.23%)
+  S2: $102764.11 (-8.82%)
+
+🚨 TRADING SIGNAL
+────────────────────────────────────────────────────────────────────────────────
+Action:           HOLD
+Strength:         4.5/10
+Confidence:       LOW
+Reasoning:        RSI approaching overbought, MACD bullish crossover, Price above MA50, Death cross (MA50 < MA200), Price above upper Bollinger Band, Price near strong resistance
+
+💰 ENTRY STRATEGY (Not Holding)
+────────────────────────────────────────────────────────────────────────────────
+
+Entry Levels:
+  Entry 1:
+    Price:      $112702.66
+    Allocation: 30% of capital
+    Reason:     Current price entry
+
+  Entry 2:
+    Price:      $110448.61
+    Allocation: 30% of capital
+    Reason:     2% dip entry
+
+  Entry 3:
+    Price:      $107934.27
+    Allocation: 40% of capital
+    Reason:     Support level entry
+
+Take Profit Targets:
+  TP 1:
+    Price:      $112950.00
+    Sell:       30% of position
+    Profit:     +0.22%
+
+Stop Loss Levels:
+  SL 1:
+    Price:      $105775.59
+    Trigger:    50% of position
+    Loss:       -6.15%
+
+  SL 2:
+    Price:      $103616.90
+    Trigger:    50% of position
+    Loss:       -8.06%
+
+════════════════════════════════════════════════════════════════════════════════
+
+⚠️  DISCLAIMER:
+This analysis is for informational purposes only. Cryptocurrency trading
+carries significant risk. Always do your own research and never invest more
+than you can afford to lose.
+
+════════════════════════════════════════════════════════════════════════════════

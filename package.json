@@ -1,0 +1,29 @@
+{
+  "name": "crypto-analyzer-bot",
+  "version": "1.0.0",
+  "description": "Advanced cryptocurrency trading analyzer with technical indicators and signal generation",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "test": "node test/test.js",
+    "backtest": "node backtest.js",
+    "batch-backtest": "node batchBacktest.js",
+    "monitor": "node monitor.js scan 4h"
+  },
+  "keywords": [
+    "crypto",
+    "trading",
+    "bot",
+    "binance",
+    "technical-analysis",
+    "cryptocurrency"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "axios": "^1.12.2"
+  },
+  "engines": {
+    "node": ">=14.0.0"
+  }
+}

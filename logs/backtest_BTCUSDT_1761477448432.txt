@@ -1,0 +1,53 @@
+════════════════════════════════════════════════════════════════════════════════
+  BACKTEST REPORT - BTCUSDT
+  Generated: 10/26/2025, 1:17:28 PM
+════════════════════════════════════════════════════════════════════════════════
+
+📊 TEST PARAMETERS
+────────────────────────────────────────────────────────────────────────────────
+Symbol:             BTCUSDT
+Start Date:         2025-06-05
+End Date:           2025-08-13T23:00:00
+Timeframe:          4h
+Initial Capital:    $10000.00
+
+💰 PERFORMANCE SUMMARY
+────────────────────────────────────────────────────────────────────────────────
+Final Value:        $10331.40
+Total Return:       3.31%
+Total Profit:       $337.47
+Total Commissions:  $12.48
+Max Drawdown:       0.00%
+Sharpe Ratio:       2.37
+
+📈 TRADE STATISTICS
+────────────────────────────────────────────────────────────────────────────────
+Total Trades:       2
+Winning Trades:     2 (100.0%)
+Losing Trades:      0 (0.0%)
+Average Win:        $168.73
+Average Loss:       $0.00
+Profit Factor:      0.00
+Avg Holding Days:   17.5
+
+📋 TRADE HISTORY
+────────────────────────────────────────────────────────────────────────────────
+
+Trade #1:
+  Entry:  7/9/2025 | $108977.44 | RSI: 55.30 | Signal: strong buy
+  Exit:   7/11/2025 | $117763.00 | Profit: $238.37 (7.95%) | Days: 2
+
+Trade #2:
+  Entry:  7/11/2025 | $116961.04 | RSI: 77.03 | Signal: buy
+  Exit:   8/13/2025 | $120860.16 | Profit: $99.09 (3.23%) | Days: 33
+
+════════════════════════════════════════════════════════════════════════════════
+
+📊 INTERPRETATION:
+
+Win Rate > 50%:     ✅ Good
+Profit Factor > 1:  ❌ Losing strategy
+Max Drawdown < 20%: ✅ Acceptable risk
+Sharpe Ratio > 1:   ✅ Good risk-adjusted returns
+
+════════════════════════════════════════════════════════════════════════════════
